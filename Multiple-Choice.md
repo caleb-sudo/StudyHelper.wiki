@@ -6,7 +6,7 @@
 * **If there is a question under your new question ADD A COMMA(,) AT THE _END_ OF THE CURLY BRAKETS**
 
 ### Step 2
-* Once you have added the curly brakets add the following inside the curly brakets.\
+* Once you have added the curly brakets add the following inside the curly brakets.
 ```json
 "type": 0,
 "question": "insert your question here",
