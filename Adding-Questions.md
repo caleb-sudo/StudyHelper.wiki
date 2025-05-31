@@ -21,6 +21,7 @@
   * [Sorting](Sorting)
   * [Numeric Response](Numeric-Response)
   * [True or False](True-or-False)
+  * [Fill in the Blanks](Fill-in-the-Blanks)
 
 ### Step 5
 * Once you have added your question(s) press the following buttons circled in red as they are shown.\
