@@ -1,12 +1,12 @@
 # How to add a multiple choice question to the question bank
 
 ### Step 1
-* Once you have found the right spot to place the question(s) add curly brakets to the correct section, as follows:\
+* Once you have found the right spot to place the question(s) add curly brackets to the correct section, as follows:\
 ![](https://github.com/caleb-sudo/StudyHelper/blob/main/resources/docs/curlyBrakets.png?raw=true)
-* **If there is a question under your new question ADD A COMMA(,) AT THE _END_ OF THE CURLY BRAKETS**
+* **If there is a question under your new question ADD A COMMA(,) AT THE _END_ OF THE CURLY BRACKETS**
 
 ### Step 2
-* Once you have added the curly brakets add the following inside the curly brakets.
+* Once you have added the curly brackets add the following inside the curly brackets.
 ```json
 "type": 0,
 "question": "insert your question here",
